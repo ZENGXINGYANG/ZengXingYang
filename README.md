@@ -16,7 +16,7 @@ Law student, School of Law and Business, Sanjiang University (Class of 2028) · 
 
 ## Now · 正在做的事
 
-_Last updated: 2026-12-03._
+_Last updated: 2026-12-06._
 
 - China's bar exam preparation as the main track; postgraduate entrance exam as the second track.
 - English: CET-6 and IELTS.
@@ -31,6 +31,7 @@ _Last updated: 2026-12-03._
 - [verify-rewrite-facts-against-source](https://github.com/ZENGXINGYANG/verify-rewrite-facts-against-source) — Check every fact a rewrite adds against the established source text, so no invented name, dialogue, date, or count slips in.
 - [complete-review-package-before-sending](https://github.com/ZENGXINGYANG/complete-review-package-before-sending) — Assemble every comparison original a reviewer must check against before sending a revision for review, so no item fails only because its material was missing.
 - [verify-time-sensitive-official-rules](https://github.com/ZENGXINGYANG/verify-time-sensitive-official-rules) — Verify an announced, published or expiring official rule from its official publisher before stating its status or deadline.
+- [verify-shorts-first-frame-readability](https://github.com/ZENGXINGYANG/verify-shorts-first-frame-readability) — Verify the first frame reads cleanly and the hook lands inside the first three seconds — before you accept the render.
 - [drama-skills](https://github.com/ZENGXINGYANG/drama-skills) — a fork of [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills), a skill pack for AI short-drama and comic-drama production.
 - Learning notes are kept privately; selected takeaways will be shared in public repos over time.
 
