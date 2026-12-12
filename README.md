@@ -35,7 +35,7 @@ _Last updated: 2026-12-12._
 - [verify-rendered-audio-identity](https://github.com/ZENGXINGYANG/verify-rendered-audio-identity) — Verify a rendered video audio track belongs to that video before you accept the render.
 - [verify-browser-login-before-dispatch](https://github.com/ZENGXINGYANG/verify-browser-login-before-dispatch) — Verify the target browser window is logged in to the site a task needs before you dispatch it, so work is never sent to a logged out window.
 - [verify-review-report-citations](https://github.com/ZENGXINGYANG/verify-review-report-citations) — Verify every passage a review report cites against the exact draft or revision before you accept the report, so a fabricated citation cannot carry a pass or a fail.
-- [decision-record](https://github.com/ZENGXINGYANG/decision-record) — Write every decision down as problem, conclusion, and what not to do, and prune shared context so agents read the current rules instead of stale ones.
+- [decision-record](https://github.com/ZENGXINGYANG/decision-record) — Write each decision down as problem, conclusion and what not to do, and prune shared context so agents read the current rules instead of stale ones.
 - [gigo-check](https://github.com/ZENGXINGYANG/gigo-check) — Check that every cited law, case, or number comes from an authoritative source and not from model memory or an unverified web result, before you accept a report or a draft.
 - [drama-skills](https://github.com/ZENGXINGYANG/drama-skills) — a fork of [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills), a skill pack for AI short-drama and comic-drama production.
 - Learning notes are kept privately; selected takeaways will be shared in public repos over time.
