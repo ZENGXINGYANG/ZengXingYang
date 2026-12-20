@@ -1,51 +1,45 @@
 # ZENG XINGYANG
 
-[![GitHub stars](https://img.shields.io/github/stars/ZENGXINGYANG/check-before-dispatching-work)](https://github.com/ZENGXINGYANG/check-before-dispatching-work)
+Law student, School of Law and Business, Sanjiang University (Class of 2028) · Intellectual Property — building in public: agent workflow skills, IP law explainers, and a long-form novel.
 
-Law student, School of Law and Business, Sanjiang University (Class of 2028) · Intellectual Property — for readers interested in IP law explained in plain language and in learning how AI agents work in public.
-
-三江学院法商学院知识产权专业 2024 级本科生，2028 年 6 月毕业。
+三江学院法商学院知识产权专业 2024 级本科生，2028 年 6 月毕业。在这里公开记录：AI Agent 工作流技能、知识产权科普创作与长篇小说。
 
 ## Focus · 方向
 
-- Aiming to become a foreign-related lawyer, preferring to practice in Chengdu, Chongqing, and Southwest China.
-
-  目标涉外律师，优先成都、重庆及西南。
-
+- Working toward a career in foreign-related legal and compliance work; Chengdu, Chongqing and Southwest China preferred, other paths kept open.
+  目标走通涉外法律与合规之路，落点不限于律所涉外、企业合规、跨境知产均可，优先成都、重庆及西南。
 - Interests: sanctions & export controls, cross-border data compliance, supply-chain labor compliance, cross-border insolvency & asset recovery.
 
 ## Now · 正在做的事
 
-_Last updated: 2026-12-12._
+_Last updated: 2026-12-20._
 
-- China's bar exam preparation as the main track; postgraduate entrance exam as the second track.
-- English: CET-6 and IELTS.
-- Creating short videos on intellectual property law for the public.
-- Writing a novel, 《消失的第七份证据》.
-- Learning in public on GitHub: exploring AI agent skills and open-source tools.
+- China's bar exam (2027) as the first priority; applying directly to Hong Kong master's programmes for 2028 entry.
+  法考第一优先；升学走港硕应届直申（2028 年入学）。
+- English: CET-6 done, IELTS next (target 6.5).
+- Writing a mystery novel, 《消失的第七份证据》 (The Seventh Missing Piece of Evidence), serialized on Fanqie — 139 chapters published and counting.
+- Creating short videos that explain intellectual property law in plain language (X, YouTube, Bilibili).
+- Learning in public on GitHub: AI agent skills and open-source tools, all repos public.
 
-## Here · 在 GitHub
+## Portfolio · 作品
 
-- [check-before-dispatching-work](https://github.com/ZENGXINGYANG/check-before-dispatching-work) — a small skill: check the status before dispatching work, so the same task is never sent twice.
-- [check-physical-action-chain-continuity](https://github.com/ZENGXINGYANG/check-physical-action-chain-continuity) — Trace objects, actions, and knowledge through a draft to identify unsupported or contradictory transitions.
-- [verify-rewrite-facts-against-source](https://github.com/ZENGXINGYANG/verify-rewrite-facts-against-source) — Check every fact a rewrite adds against the established source text, so no invented name, dialogue, date, or count slips in.
-- [complete-review-package-before-sending](https://github.com/ZENGXINGYANG/complete-review-package-before-sending) — Assemble every comparison original a reviewer must check against before sending a revision for review, so no item fails only because its material was missing.
-- [verify-time-sensitive-official-rules](https://github.com/ZENGXINGYANG/verify-time-sensitive-official-rules) — Verify an announced, published or expiring official rule from its official publisher before stating its status or deadline.
-- [verify-shorts-first-frame-readability](https://github.com/ZENGXINGYANG/verify-shorts-first-frame-readability) — Verify the first frame reads cleanly and the hook lands inside the first three seconds — before you accept the render.
-- [verify-rendered-audio-identity](https://github.com/ZENGXINGYANG/verify-rendered-audio-identity) — Verify a rendered video audio track belongs to that video before you accept the render.
-- [verify-browser-login-before-dispatch](https://github.com/ZENGXINGYANG/verify-browser-login-before-dispatch) — Verify the target browser window is logged in to the site a task needs before you dispatch it, so work is never sent to a logged out window.
-- [verify-review-report-citations](https://github.com/ZENGXINGYANG/verify-review-report-citations) — Verify every passage a review report cites against the exact draft or revision before you accept the report, so a fabricated citation cannot carry a pass or a fail.
-- [decision-record](https://github.com/ZENGXINGYANG/decision-record) — Write each decision down as problem, conclusion and what not to do, and prune shared context so agents read the current rules instead of stale ones.
-- [gigo-check](https://github.com/ZENGXINGYANG/gigo-check) — Check that every cited law, case, or number comes from an authoritative source and not from model memory or an unverified web result, before you accept a report or a draft.
-- [drama-skills](https://github.com/ZENGXINGYANG/drama-skills) — a fork of [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills), a skill pack for AI short-drama and comic-drama production.
-- Learning notes are kept privately; selected takeaways will be shared in public repos over time.
+- **Multi-AI Workflow Agent** — a multi-model workflow agent (Fetch.ai track, Merry Shipmas hackathon, submitted for judging).
+  Repo: https://github.com/ZENGXINGYANG/multi-ai-workflow-agent · Live: https://multi-ai-workflow-agent.vercel.app/
+- **WorkBuddy skills** — 《开源许可证商用合规自查助手》 (free) and 《自媒体与网文发稿前版权自查助手》 (¥9), both published.
+- **Music** — original songs released on 汽水音乐 (Soda Music).
 
-## Elsewhere · 其他平台
+## Agent workflow skills · 工作流技能（全部公开）
 
-- [Bilibili · 太阳总要归落日吧](https://space.bilibili.com/500512206)
-- [Douyin · 想吃麦旋风](https://www.douyin.com/user/MS4wLjABAAAAckmInVZlfkxl0h4V90MBGjPrEHvO6r4eEaR_37ctU6Ixm7vcH8R8EgdPlxmc3gVc)
-- [Xiaohongshu · 風之翼](https://www.xiaohongshu.com/user/profile/653de5e9000000000d005266)
-
-## Say hello
-
-If you are interested in IP law explained in plain language or in AI agent skills, feel free to open an issue on the [skill repository](https://github.com/ZENGXINGYANG/check-before-dispatching-work/issues) or write to 12024031074@stu.sju.edu.cn.
+- [check-before-dispatching-work](https://github.com/ZENGXINGYANG/check-before-dispatching-work) — check the status before dispatching work, so the same task is never sent twice.
+- [route-before-asking-user](https://github.com/ZENGXINGYANG/route-before-asking-user) — exhaust every route before asking the user to act.
+- [decision-record](https://github.com/ZENGXINGYANG/decision-record) — write each decision down as problem, conclusion and what not to do.
+- [write-for-a-specific-reader](https://github.com/ZENGXINGYANG/write-for-a-specific-reader) — write for a named reader in the register of the real relationship.
+- [verify-rewrite-facts-against-source](https://github.com/ZENGXINGYANG/verify-rewrite-facts-against-source) — check every fact a rewrite adds against the source text.
+- [verify-review-report-citations](https://github.com/ZENGXINGYANG/verify-review-report-citations) — verify a review report's citations against the original.
+- [verify-time-sensitive-official-rules](https://github.com/ZENGXINGYANG/verify-time-sensitive-official-rules) — re-check time-sensitive rules against official sources.
+- [verify-browser-login-before-dispatch](https://github.com/ZENGXINGYANG/verify-browser-login-before-dispatch) — confirm a browser session is really logged in before dispatching work to it.
+- [verify-rendered-audio-identity](https://github.com/ZENGXINGYANG/verify-rendered-audio-identity) — verify the audio in a rendered video is the intended track.
+- [verify-shorts-first-frame-readability](https://github.com/ZENGXINGYANG/verify-shorts-first-frame-readability) — check a short video's first frame reads cleanly.
+- [complete-review-package-before-sending](https://github.com/ZENGXINGYANG/complete-review-package-before-sending) — assemble the full review package before sending it out.
+- [check-physical-action-chain-continuity](https://github.com/ZENGXINGYANG/check-physical-action-chain-continuity) — trace objects and actions for continuity across a narrative.
+- [gigo-check](https://github.com/ZENGXINGYANG/gigo-check) — garbage-in, garbage-out checks for agent inputs.
