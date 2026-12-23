@@ -12,12 +12,12 @@ Law student, School of Law and Business, Sanjiang University (Class of 2028) · 
 
 ## Now · 正在做的事
 
-_Last updated: 2026-12-20._
+_Last updated: 2026-12-23._
 
 - China's bar exam (2027) as the first priority; applying directly to Hong Kong master's programmes for 2028 entry.
   法考第一优先；升学走港硕应届直申（2028 年入学）。
 - English: CET-6 done, IELTS next (target 6.5).
-- Writing a mystery novel, 《消失的第七份证据》 (The Seventh Missing Piece of Evidence), serialized on Fanqie — 139 chapters published and counting.
+- Writing a mystery novel, 《消失的第七份证据》 (The Seventh Missing Piece of Evidence), serialized on Fanqie — new chapters published regularly.
 - Creating short videos that explain intellectual property law in plain language (X, YouTube, Bilibili).
 - Learning in public on GitHub: AI agent skills and open-source tools, all repos public.
 
@@ -43,3 +43,5 @@ _Last updated: 2026-12-20._
 - [complete-review-package-before-sending](https://github.com/ZENGXINGYANG/complete-review-package-before-sending) — assemble the full review package before sending it out.
 - [check-physical-action-chain-continuity](https://github.com/ZENGXINGYANG/check-physical-action-chain-continuity) — trace objects and actions for continuity across a narrative.
 - [gigo-check](https://github.com/ZENGXINGYANG/gigo-check) — garbage-in, garbage-out checks for agent inputs.
+- [writing-plans](https://github.com/ZENGXINGYANG/writing-plans) — turn a multi-step or multi-platform task into a state-file plan with owners, outputs and breakpoints, so work resumes without duplication.
+- [systematic-debugging](https://github.com/ZENGXINGYANG/systematic-debugging) — diagnose a failing tool, login, quota or pipeline one layer at a time and verify the fix end to end.
