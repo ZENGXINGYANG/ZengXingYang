@@ -45,3 +45,4 @@ _Last updated: 2026-12-23._
 - [gigo-check](https://github.com/ZENGXINGYANG/gigo-check) — garbage-in, garbage-out checks for agent inputs.
 - [writing-plans](https://github.com/ZENGXINGYANG/writing-plans) — turn a multi-step or multi-platform task into a state-file plan with owners, outputs and breakpoints, so work resumes without duplication.
 - [systematic-debugging](https://github.com/ZENGXINGYANG/systematic-debugging) — diagnose a failing tool, login, quota or pipeline one layer at a time and verify the fix end to end.
+- [fill-supplied-template-exactly](https://github.com/ZENGXINGYANG/fill-supplied-template-exactly) — fill the newest supplied template from a copy, preserve its structure and others' fields, and diff/render-check before delivery.
