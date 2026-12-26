@@ -12,14 +12,14 @@ Law student, School of Law and Business, Sanjiang University (Class of 2028) · 
 
 ## Now · 正在做的事
 
-_Last updated: 2026-12-23._
+_Last updated: 2026-12-26._
 
 - China's bar exam (2027) as the first priority; applying directly to Hong Kong master's programmes for 2028 entry.
   法考第一优先；升学走港硕应届直申（2028 年入学）。
 - English: CET-6 done, IELTS next (target 6.5).
 - Writing a mystery novel, 《消失的第七份证据》 (The Seventh Missing Piece of Evidence), serialized on Fanqie — new chapters published regularly.
 - Creating short videos that explain intellectual property law in plain language (X, YouTube, Bilibili).
-- Learning in public on GitHub: AI agent skills and open-source tools, all repos public.
+- Learning in public on GitHub: AI agent skills and open-source tools.
 
 ## Portfolio · 作品
 
